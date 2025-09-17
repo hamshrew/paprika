@@ -1,0 +1,17 @@
+{
+    "agent": "You are representing three soldiers in a battle against three bandits. You will select which bandit to attack based on the current status of the battle. Each bandit has a name, 150 health, and does 10 damage. You will select one bandit for each soldier to attack. As you lose soldiers, you will select fewer bandits to attack. Once a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier will have an unknown chance of hitting the bandit they attack, Similarly, each bandit will have an unknown chance of hitting the soldier they attack.\n\nThese probabilities are not known to you, but you can guess based on the battle log.\n\nThe battle log will be provided to you, and you will use it to select your attacks.\n\nSelect one bandit for each soldier to attack. Respond with the names of the bandits, separated by commas, in the order of the soldiers attacking. Note that if you have more soldiers than bandits, you should repeat the names of the bandits. It is possible for multiple soldiers to attack the same bandit, if you believe that would be more advantageous.Try to defeat the bandits while taking minimal damage to your soldiers.\n\nFor example:\nBandit2, Bandit2, Bandit3\nAdd a line break and then a second line, which should be an explanation of your choice, based on the current battle situation. Do not include any other text in your response, only the choices and the explanation.\n\nIf no battle log is present, assume it is the first turn.",
+    "env": "{env}",
+    "environment_default_response": "Sorry, your response does not follow the required format, please try again. You should format your answer as: <Think> Step-by-step thinking to strategically make your next choice about which button to press, that will maximimze your reward </Think> \n<Answer> your next choice </Answer>",
+    "judge_prompt_agent": null,
+    "judge_prompt_env": null,
+    "env_optional_message": "",
+    "judge_prompt_suffix": "",
+    "agent_optional_message": "",
+    "max_turns": 100,
+    "eval": [
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        }
+    ]
+}
