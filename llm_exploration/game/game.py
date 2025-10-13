@@ -731,7 +731,9 @@ class GameSimulator:
         # environment specified reward, we should use the negative reward
         # to do this
         rewards = self.env.get_rewards()
-        if rewards is None:
+        if (rewards is None or "rewards_per_timestep" not in rewards or
+            len(rewards["rewards_per_timestep"]) == 0 or
+            not isinstance(rewards["rewards_per_timestep"][0], float)):
             num_turns = turn
         else:
             num_turns = float(-np.sum(rewards["rewards_per_timestep"]))

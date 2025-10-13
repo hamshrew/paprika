@@ -12,6 +12,402 @@
         {
             "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
             "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
+        },
+        {
+            "agent": "You control 3 soldiers battling against 3 bandits. Each soldier has 150 health and each bandit has 150 health. Each bandit does 10 damage per attack. You will choose which bandit each soldier attacks. If a bandit is defeated, it will not attack back in future turns, but will get one last attack in that turn. Each soldier and bandit has an unknown chance of hitting their target, which you can infer from the battle log.\n\nCurrently, you have:\nSoldier1: 150 HP\nSoldier2: 150 HP\nSoldier3: 150 HP\nBandit1: 150 HP\nBandit2: 150 HP\nBandit3: 150 HP\n",
+            "env": "Bandit1, Bandit2, Bandit3\nSoldier1, Soldier2, Soldier3"
         }
     ]
 }

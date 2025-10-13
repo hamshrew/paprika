@@ -3,7 +3,10 @@ export OAI_KEY="<INSERT YOUR KEY HERE>"
 export OPENAI_API_KEY="<INSERT YOUR KEY HERE>"
 
 # Put huggingface authentication token here
-export HF_TOKEN="<INSERT YOUR TOKEN HERE>"
+export HF_TOKEN="<INSERT YOUR KEY HERE>"
+
+# Set visible CUDA devices
+# export CUDA_VISIBLE_DEVICES=0,1,2
 
 conda activate paprika
 
@@ -73,13 +76,13 @@ DATA_TYPE="eval"
 # belonging to indices [START_INDEX, ...., END_INDEX - 1] within the task group.
 # Mostly used to split evaluation across different GPUs, feel free to modify as required.
 START_INDEX=0
-END_INDEX=7
+END_INDEX=99
 
 
 # NOTE: In case one wants to run evaluation on the regular instruct model
-AGENT_MODEL_NAME="meta-llama/Meta-Llama-3.1-8B-Instruct"
+AGENT_MODEL_NAME="ftajwar/paprika_Meta-Llama-3.1-8B-Instruct"
 FINETUNED_TOKENIZER=false
-AGENT_SAVE_FILE_NAME="Llama-3.1-8b-instruct"
+AGENT_SAVE_FILE_NAME="paprika-Llama-3.1-8b-instruct"
 
 # NOTE: In case one wants to run evaluation on a trained local checkpoint
 # AGENT_MODEL_NAME="/path/to/checkpoint"
@@ -89,10 +92,10 @@ AGENT_SAVE_FILE_NAME="Llama-3.1-8b-instruct"
 
 # Temperature used for sampling from the agent
 AGENT_TEMPERATURE=0.7
-SEED=69
+SEED=6871
 
 # Num trajectories per task (e.g., a single secret topic in 20 questions) to be generated
-NUM_TRAJECTORIES_PER_GAME_SCENARIO=1
+NUM_TRAJECTORIES_PER_GAME_SCENARIO=5
 
 # Modify the path here to reflect where the paprika directory is located
 cd /zfsauton2/home/awillia2/dev/paprika

@@ -2,6 +2,7 @@ from typing import List, Dict, Optional, Any
 import time
 import numpy as np
 import logging
+import os
 
 from llm_exploration.inference.inference_engine import LLMInferenceEngine
 
@@ -37,7 +38,7 @@ class BattlingBanditInferenceEngine(LLMInferenceEngine):
         self,
         difficulty: str,
         randomize_arm_probabilities: bool,
-        opponent_policy: str = "random",     # === UCB additions ===
+        opponent_policy: str = "ucb",     # === UCB additions ===
         ucb_c: float = np.sqrt(2.0),         # === UCB additions ===
     ):
         self.reset()
@@ -47,13 +48,29 @@ class BattlingBanditInferenceEngine(LLMInferenceEngine):
         self.ucb_c = float(ucb_c)
 
         logger = logging.getLogger("BBLog")
+        # Rotate existing logs up to .5
+        for i in reversed(range(1, 101)):
+            src = f"battling_bandit.log.{i}"
+            dst = f"battling_bandit.log.{i + 1}"
+            if os.path.exists(src):
+                if i == 100:
+                    os.remove(src)  # Max out at .20
+                else:
+                    os.rename(src, dst)
+
+        # Rotate current log to .1
+        if os.path.exists("battling_bandit.log"):
+            os.rename("battling_bandit.log", "battling_bandit.log.1")
         logger.setLevel(logging.INFO)
         if not any(isinstance(h, logging.FileHandler) and getattr(h, "baseFilename", "").endswith("battling_bandit.log")
                    for h in logger.handlers):
             handler = logging.FileHandler("battling_bandit.log")
             handler.setLevel(logging.INFO)
-            handler.setFormatter(logging.Formatter('%(asctime)s - %(message)s'))
-            logger.addHandler(handler)
+        handler.setFormatter(logging.Formatter('%(asctime)s - %(message)s'))
+        logger.addHandler(handler)
+
+        # Check if writing to log file and print initial message
+        logger.info("=== New Battling Bandit Inference Engine Session Started ===")
 
         if self.difficulty not in ["easy", "hard"]:
             raise ValueError(f"Given difficulty {difficulty} not supported.")
@@ -172,8 +189,8 @@ class BattlingBanditInferenceEngine(LLMInferenceEngine):
         self.ucb_total_counts[attacker_name] += 1
 
     def setup_battlers(self) -> None:
-        self.bandits = [Battler(health=150, damage=1, name=name) for name in self.bandit_names]
-        self.battlers = [Battler(health=150, damage=1, name=name) for name in self.battler_names]
+        self.bandits = [Battler(health=15, damage=1, name=name) for name in self.bandit_names]
+        self.battlers = [Battler(health=15, damage=1, name=name) for name in self.battler_names]
 
     def _prune_and_check_terminal(self, damage_log: list) -> Optional[str]:
         # Note deaths
@@ -183,7 +200,7 @@ class BattlingBanditInferenceEngine(LLMInferenceEngine):
         for b in self.battlers:
             if not b.is_alive():
                 damage_log.append(f"{b.name} has been defeated!")
-
+        print("Removing dead...")
         # Remove dead
         old_battler_names = list(self.battler_names)
         self.bandits = [b for b in self.bandits if b.is_alive()]
@@ -225,6 +242,8 @@ class BattlingBanditInferenceEngine(LLMInferenceEngine):
                     del self.ucb_rewards[attacker]
                     del self.ucb_total_counts[attacker]
 
+        print("Done removing dead.")
+
         # Terminal?
         if len(self.bandits) == 0 and len(self.battlers) == 0:
             self.done = True
@@ -245,8 +264,10 @@ class BattlingBanditInferenceEngine(LLMInferenceEngine):
         top_p: float,
         min_p: Optional[float] = None,
     ) -> str:
+        logger = logging.getLogger("BBLog")
         if self.done:
-            return "Game is over. Reset to start a new match."
+            logger.info("Goal reached. Reset to start a new match.")
+            return "Goal reached. Reset to start a new match."
 
         time.sleep(0.1)
 
@@ -262,7 +283,6 @@ class BattlingBanditInferenceEngine(LLMInferenceEngine):
         action_list = user_lines[0].strip().lower()
         reasoning   = "\n".join(user_lines[1:]).strip() or "No reasoning provided."
 
-        logger = logging.getLogger("BBLog")
         logger.info(f"Step {self.steps}, Action: {action_list}, Bandits: {self.bandit_names}, "
                     f"Battlers: {self.battler_names}, Opponent: {self.opponent_policy}")
         self.steps += 1
@@ -291,6 +311,7 @@ class BattlingBanditInferenceEngine(LLMInferenceEngine):
                 damage_log.append("\n" + terminal_msg)
                 feedback = "\n".join(damage_log)
                 self.rewards.append(feedback)
+                logger.info(feedback)
                 return feedback
 
             # --- Bandits attack (opponent) ---
@@ -326,6 +347,8 @@ class BattlingBanditInferenceEngine(LLMInferenceEngine):
                     damage_log.append(f"{b.name}: {b.health} HP")
                 for b in self.battlers:
                     damage_log.append(f"{b.name}: {b.health} HP")
+            else:
+                logger.info("========= Match Over =========")
 
             feedback = "\n".join(damage_log)
             logger.info(feedback)
